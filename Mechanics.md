@@ -26,4 +26,5 @@ Starting a game loads the player into the scene with six bullets with six names 
 * Gold: 2x boost, requirement = < 5s per person
 * Silver: 1.5x boost, requirement = < 10s per person
 * Bronze: 1x, requirement = >10s per person
+
 You get $10,000 for every successful kill, and a -$5000 fine for any missed-kill, plus a felony charge.
