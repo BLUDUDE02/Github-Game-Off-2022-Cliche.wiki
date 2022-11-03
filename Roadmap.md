@@ -1,1 +1,20 @@
 # Roadmap
+
+### Week 1 (Nov 1 - Nov 7)
+* Planning
+* Art Design
+* Initial coding/ project setup
+* Player Movement
+### Week 2 (Nov 8 - Nov 14)
+* Weapon usage
+* UI Design
+* Level Design
+### Week 3 (Nov 15 - Nov 21)
+* NPC Generation
+* NPC Movement
+* Scoring
+### Final Week (Nov 22 - Dec 1)
+* Dialogue
+* Gameplay loop
+* Bug fixes
+* Final Submission / itch.io page setup
