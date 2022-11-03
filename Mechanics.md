@@ -12,7 +12,7 @@ You get $10,000 for every successful kill, and a -$5000 fine for any missed-kill
 Movement will be Half-Life style physics based, first person with jumping, sprinting and crouching.
 Custom Key binds will be available, but defaults will be WASD, Space, Left Shift and Left CTRL.
 ## Gun Controls
-### Firing/Aiming
+#### Firing/Aiming
 * Mouse 1: Fire
 * Mouse 2: Focus
 * Mouse Movement 3: Aim
