@@ -7,7 +7,7 @@ Starting a game loads the player into the scene with six bullets with six names 
 
 You get $10,000 for every successful kill, and a -$5000 fine for any missed-kill, plus a felony charge.
 
-# Player Controls
+# Gameplay
 ## Movement
 Movement will be Half-Life style physics based, first person with jumping, sprinting and crouching.
 Custom Key binds will be available, but defaults will be WASD, Space, Left Shift and Left CTRL.
@@ -19,7 +19,9 @@ Custom Key binds will be available, but defaults will be WASD, Space, Left Shift
 ### Selecting Bullets
 * Using the scroll wheel will change the active bullet in your revolver This will be reflected on the HUD
 
-# AI
+## Dialogue
+Press E to talk to an NPC - your question will be randomized and about the active person in your revolver. NPCs will *not* state that they are the person but will not mislead you in your search.
+
 ## NPC (Passive / Targets)
 NPC's will be basic, using NavMeshAgents and randomly generated focal points to navigate their surroundings, interacting with each stop.
 i.e., in a grocery store, NPC will walk to random isle, peruse an object, and move on. They don't really need to be good.
