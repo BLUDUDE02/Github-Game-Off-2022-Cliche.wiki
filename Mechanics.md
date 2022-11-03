@@ -30,4 +30,6 @@ i.e., in a grocery store, NPC will walk to random isle, peruse an object, and mo
 #### NPC (Police)
 Police NPCs are spawned when an incorrect person is shot - they have no ranged attacks but do have a baton, which is a one hit kill.
 You can shoot them, but your felony count will increase, so another cop will spawn at the door on kill.
-
+#### NPC Communication
+Passive NPC's (not Cops) can talk to you via composited sentences, Mad-libs style, mentioning either appearance or behavior. i.e. a player might say
+"<PERSON> is tall and has green shoes" or "<PERSON> likes dairy products"
