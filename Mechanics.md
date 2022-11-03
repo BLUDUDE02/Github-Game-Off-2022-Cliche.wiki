@@ -1,9 +1,9 @@
 # Game Rules
 ## Level description
-Starting a game loads the player into the scene with six bullets with six names of people they need to find - the bullets themselves have features that indicate what sort of person the player is looking for. There is a time benefit, which gives you a tier-based boost based on your timing as follows:
-* Gold: 2x boost, requirement = < 5s per person
-* Silver: 1.5x boost, requirement = < 10s per person
-* Bronze: 1x, requirement = >10s per person
+Starting a game loads the player into the scene with six bullets with six names of people they need to find. You'll need to talk to the NPCs to determine who/where each person is, and your questions are based on the active bullet in your gun. There is a time benefit, which gives you a tier-based boost based on your timing as follows:
+* Gold: 2x boost, requirement = < 10s per person
+* Silver: 1.5x boost, requirement = < 20s per person
+* Bronze: 1x, requirement = >20s per person
 
 You get $10,000 for every successful kill, and a -$5000 fine for any missed-kill, plus a felony charge.
 
