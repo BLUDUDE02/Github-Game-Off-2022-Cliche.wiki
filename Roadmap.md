@@ -1,5 +1,3 @@
-# Roadmap
-
 ### Week 1 (Nov 1 - Nov 7)
 * Planning
 * Art Design
