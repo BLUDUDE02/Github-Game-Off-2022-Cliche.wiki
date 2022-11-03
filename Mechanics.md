@@ -19,3 +19,11 @@ NPC's will have three rigged base-models, with multiple areas for color variatio
 ## NPC (Police)
 Police NPCs are spawned when an incorrect person is shot - they have no ranged attacks but do have a baton, which is a one hit kill.
 You can shoot them, but your felony count will increase, so another cop will spawn at the door on kill.
+
+# Game Rules
+## Level description
+Starting a game loads the player into the scene with six bullets with six names of people they need to find - the bullets themselves have features that indicate what sort of person the player is looking for. There is a time benefit, which gives you a tier-based boost based on your timing as follows:
+* Gold: 2x boost, requirement = < 5s per person
+* Silver: 1.5x boost, requirement = < 10s per person
+* Bronze: 1x, requirement = >10s per person
+You get $10,000 for every successful kill, and a -$5000 fine for any missed-kill, plus a felony charge.
