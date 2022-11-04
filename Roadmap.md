@@ -1,8 +1,8 @@
 ### Week 1 (Nov 1 - Nov 7)
-* Planning
+* Planning COMPLETE
 * Art Design
-* Initial coding/ project setup
-* Player Movement
+* Initial coding/ project setup COMPLETE
+* Player Movement COMPLETE
 ### Week 2 (Nov 8 - Nov 14)
 * Weapon usage
 * UI Design
