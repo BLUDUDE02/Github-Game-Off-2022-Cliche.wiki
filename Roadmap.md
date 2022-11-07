@@ -5,7 +5,7 @@
 * Player Movement COMPLETE
 ### Week 2 (Nov 8 - Nov 14)
 * Art Design
-* UI Design
+* UI Design COMPLETE
 * Level Design
 ### Week 3 (Nov 15 - Nov 21)
 * NPC Generation
