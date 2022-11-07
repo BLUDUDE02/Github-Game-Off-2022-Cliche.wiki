@@ -3,6 +3,7 @@
 * Weapon usage COMPLETE
 * Initial coding/ project setup COMPLETE
 * Player Movement COMPLETE
+* Sound Design COMPLETE
 ### Week 2 (Nov 8 - Nov 14)
 * Art Design
 * UI Design COMPLETE
