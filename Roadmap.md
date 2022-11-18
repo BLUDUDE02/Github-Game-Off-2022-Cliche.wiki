@@ -10,10 +10,10 @@
 * Level Design
 ### Week 3 (Nov 15 - Nov 21)
 * NPC Generation
-* NPC Movement
+* NPC Movement COMPLETE
 * Scoring
 ### Final Week (Nov 22 - Dec 1)
-* Dialogue
+* Dialogue COMPLETE
 * Gameplay loop
 * Bug fixes
 * Final Submission / itch.io page setup
