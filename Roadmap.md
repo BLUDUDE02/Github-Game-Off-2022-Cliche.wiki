@@ -7,9 +7,9 @@
 ### Week 2 (Nov 8 - Nov 14)
 * Art Design COMPLETE
 * UI Design COMPLETE
-* Level Design
+* Level Design COMPLETE
 ### Week 3 (Nov 15 - Nov 21)
-* NPC Generation complete
+* NPC Generation COMPLETE
 * NPC Movement COMPLETE
 * Scoring
 ### Final Week (Nov 22 - Dec 1)
