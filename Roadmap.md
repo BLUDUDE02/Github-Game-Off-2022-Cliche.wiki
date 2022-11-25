@@ -11,9 +11,10 @@
 ### Week 3 (Nov 15 - Nov 21)
 * NPC Generation COMPLETE
 * NPC Movement COMPLETE
-* Scoring
 ### Final Week (Nov 22 - Dec 1)
 * Dialogue COMPLETE
 * Gameplay loop
+* Kitchen, Conference room, and Bathroom Design
+* Opening cutscene
 * Bug fixes
 * Final Submission / itch.io page setup
